@@ -118,7 +118,7 @@ export default function TopNav() {
 
               {/* Notifications Dropdown */}
               {showNotifications && (
-                <div className="absolute right-0 mt-2 w-[92vw] max-w-sm md:w-96 bg-[#1a2332] border border-gray-700 rounded-lg shadow-xl overflow-hidden z-50">
+                <div className="max-md:fixed max-md:left-2 max-md:right-2 max-md:top-[68px] max-md:w-auto max-md:max-w-none md:absolute md:right-0 mt-2 md:w-96 bg-[#1a2332] border border-gray-700 rounded-lg shadow-xl overflow-hidden z-50">
                   {/* Header */}
                   <div className="p-4 border-b border-gray-700 flex items-center justify-between">
                     <h3 className="text-white font-semibold">Notifications</h3>
